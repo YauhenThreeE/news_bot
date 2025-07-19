@@ -195,4 +195,46 @@ from processing.summarizer import summarize_article
 
 **Готово к использованию!** 🎉
 
-This project is designed to be a comprehensive solution for news aggregation and distribution, leveraging the latest in AI and cloud technologies to deliver timely and relevant news content across multiple platforms. 
+This project is designed to be a comprehensive solution for news aggregation and distribution, leveraging the latest in AI and cloud technologies to deliver timely and relevant news content across multiple platforms.
+
+## 📤 Развёртывание на GitHub
+
+### Клонирование проекта с GitHub
+```bash
+git clone https://github.com/YOUR_USERNAME/REPOSITORY_NAME.git
+cd REPOSITORY_NAME
+```
+
+### Настройка после клонирования
+1. Создайте виртуальное окружение:
+```bash
+python3 -m venv .venv
+source .venv/bin/activate  # macOS/Linux
+# или .venv\Scripts\activate  # Windows
+```
+
+2. Установите зависимости:
+```bash
+pip install -r requirements.txt
+```
+
+3. Скопируйте и настройте переменные окружения:
+```bash
+cp .env.example .env
+# Отредактируйте .env файл, добавив ваши API ключи
+```
+
+4. Настройте PostgreSQL (опционально):
+```bash
+./setup_postgres.sh
+```
+
+5. Протестируйте проект:
+```bash
+python test_run.py
+```
+
+6. Запустите бота:
+```bash
+./start.sh
+```
