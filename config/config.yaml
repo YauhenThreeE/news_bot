@@ -1,0 +1,10 @@
+rss_feeds:
+  - https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml
+  - https://hnrss.org/frontpage
+schedule:
+  digest_interval_minutes: 60
+platforms:
+  telegram: true
+  twitter: true
+  instagram: true
+  threads: false 
